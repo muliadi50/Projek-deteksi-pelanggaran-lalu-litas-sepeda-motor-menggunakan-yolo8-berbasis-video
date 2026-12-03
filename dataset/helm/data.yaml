@@ -1,0 +1,12 @@
+path: D:/SEMESTER 5/Praktikum pengolahan citra digital/DETEKSI_PELANGGARAN_LALU_LINTAS/dataset/helm
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names:
+  0: Motorcycle
+  1: No-Helmet
+  2: Person
+  3: Yes-Helmet
